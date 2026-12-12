@@ -9,12 +9,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Ditzzx-vibecoder/fake-ff-v2.git"
+    "url": "git+https://github.com/Napoleon-Fibonacci/fake-ff-v2.git"
   },
   "bugs": {
-    "url": "https://github.com/Ditzzx-vibecoder/fake-ff-v2/issues"
+    "url": "https://github.com/Napoleon-Fibonacci/fake-ff-v2/issues"
   },
-  "homepage": "https://github.com/Ditzzx-vibecoder/fake-ff-v2#readme",
+  "homepage": "https://github.com/Napoleon-Fibonacci/fake-ff-v2#readme",
   "engines": {
     "node": ">=20"
   },
