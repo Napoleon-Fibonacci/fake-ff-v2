@@ -28,7 +28,7 @@ const solo = await generateFF({
   lobby: 5
 })
 
-// 2. Duo (2 orang, lobby 1-50)
+// 2. Duo (2 orang, lobby 1-37)
 const duo = await generateDuo({
   usernames: ['JMK FUAD', 'JMK AMBA'],
   lobby: 1
@@ -79,7 +79,7 @@ console.log(squad4)
 | `username`   | string   | No       | Player  | Nama player solo (max 20 karakter) |
 | `usernames`  | string[] | No       | -       | List nama player (2 untuk `duo`, 4 untuk `squad4`, 5 untuk `squad5`) |
 | `mode`       | string   | No       | auto    | `'solo'`, `'duo'`, `'squad4'`, `'squad5'`, atau `'squad'` (auto). Kirim 2 nama tanpa mode → otomatis `duo` |
-| `lobby`      | number   | No       | random  | Nomor lobby (`solo`: 1-30, `duo`: 1-50, `squad4`: 1-17, `squad5`: 1-24) |
+| `lobby`      | number   | No       | random  | Nomor lobby (`solo`: 1-30, `duo`: 1-37, `squad4`: 1-17, `squad5`: 1-24) |
 | `outputDir`  | string   | No       | ./      | Folder output file JPG |
 
 ## Available Lobbies
@@ -119,7 +119,7 @@ console.log(squad4)
 | 29 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/solo/29.jpg" width="150"/> |
 | 30 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/solo/30.jpg" width="150"/> |
 
-### Duo (1–50)
+### Duo (1–37)
 
 | Lobby | Preview |
 |-------|---------|
@@ -160,19 +160,6 @@ console.log(squad4)
 | 35 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/35.jpeg" width="150"/> |
 | 36 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/36.jpeg" width="150"/> |
 | 37 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/37.jpeg" width="150"/> |
-| 38 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/38.jpeg" width="150"/> |
-| 39 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/39.jpeg" width="150"/> |
-| 40 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/40.jpeg" width="150"/> |
-| 41 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/41.jpeg" width="150"/> |
-| 42 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/42.jpeg" width="150"/> |
-| 43 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/43.jpeg" width="150"/> |
-| 44 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/44.jpeg" width="150"/> |
-| 45 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/45.jpeg" width="150"/> |
-| 46 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/46.jpeg" width="150"/> |
-| 47 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/47.jpeg" width="150"/> |
-| 48 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/48.jpeg" width="150"/> |
-| 49 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/49.jpeg" width="150"/> |
-| 50 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/duo/50.jpeg" width="150"/> |
 
 ### Squad 4 (1–17)
 
@@ -226,6 +213,11 @@ console.log(squad4)
 | 24 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/squad5/24.jpeg" width="250"/> |
 
 ## Changelog
+
+### 1.0.3
+- Duo: 13 lobby bermasalah dihapus (nick hanya terbaca 1 / terpotong / terlalu sempit) → tersisa **37 lobby** (1–37)
+- Rapikan aset `assets/lobby/duo/1.jpeg`–`37.jpeg` dan override koordinat
+- Verifikasi 37/37 lobby, 0 mismatch dimensi
 
 ### 1.0.2
 - Perbaiki gambar preview di README (sekarang dari repo ini, tidak lagi broken image)

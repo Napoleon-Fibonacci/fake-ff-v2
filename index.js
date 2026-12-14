@@ -9,7 +9,7 @@ const ASSETS = {
 }
 
 const LOBBY_COUNT = 30
-const DUO_LOBBY_COUNT = 50
+const DUO_LOBBY_COUNT = 37
 const SQUAD4_LOBBY_COUNT = 17
 const SQUAD5_LOBBY_COUNT = 24
 
@@ -157,92 +157,40 @@ const config = {
         { a: 1500, b: 1584, c: 815, d: 1140, centerX: 978, fontSize: 58, maxChars: 20 },
       ],
       28: [
-        { a: 1655, b: 1739, c: 6, d: 142, centerX: 74, fontSize: 58, maxChars: 20 },
-        { a: 1499, b: 1583, c: 447, d: 882, centerX: 665, fontSize: 58, maxChars: 20 },
-      ],
-      29: [
-        { a: 1490, b: 1566, c: 8, d: 342, centerX: 175, fontSize: 52, maxChars: 20 },
-        { a: 1349, b: 1425, c: 676, d: 1072, centerX: 874, fontSize: 52, maxChars: 20 },
-      ],
-      30: [
         { a: 1490, b: 1566, c: 84, d: 376, centerX: 230, fontSize: 52, maxChars: 20 },
         { a: 1349, b: 1425, c: 746, d: 1072, centerX: 909, fontSize: 52, maxChars: 20 },
       ],
-      31: [
-        { a: 1490, b: 1566, c: 208, d: 510, centerX: 359, fontSize: 52, maxChars: 20 },
-        { a: 1349, b: 1425, c: 880, d: 1072, centerX: 976, fontSize: 52, maxChars: 20 },
-      ],
-      32: [
+      29: [
         { a: 1490, b: 1566, c: 70, d: 458, centerX: 264, fontSize: 52, maxChars: 20 },
         { a: 1349, b: 1425, c: 754, d: 1072, centerX: 913, fontSize: 52, maxChars: 20 },
       ],
-      33: [
-        { a: 1490, b: 1566, c: 220, d: 522, centerX: 371, fontSize: 52, maxChars: 20 },
-        { a: 1349, b: 1425, c: 890, d: 1072, centerX: 981, fontSize: 52, maxChars: 20 },
-      ],
-      34: [
-        { a: 1490, b: 1566, c: 450, d: 750, centerX: 600, fontSize: 52, maxChars: 20 },
-        { a: 1349, b: 1425, c: 1110, d: 1410, centerX: 1260, fontSize: 52, maxChars: 20 },
-      ],
-      35: [
-        { a: 1490, b: 1566, c: 42, d: 340, centerX: 191, fontSize: 52, maxChars: 20 },
-        { a: 1349, b: 1425, c: 705, d: 1072, centerX: 889, fontSize: 52, maxChars: 20 },
-      ],
-      36: [
-        { a: 1490, b: 1566, c: 45, d: 345, centerX: 195, fontSize: 52, maxChars: 20 },
-        { a: 1349, b: 1425, c: 715, d: 1072, centerX: 894, fontSize: 52, maxChars: 20 },
-      ],
-      37: [
+      30: [
         { a: 1490, b: 1566, c: 75, d: 375, centerX: 225, fontSize: 52, maxChars: 20 },
         { a: 1349, b: 1425, c: 740, d: 1072, centerX: 906, fontSize: 52, maxChars: 20 },
       ],
-      38: [
+      31: [
         { a: 1490, b: 1566, c: 75, d: 375, centerX: 225, fontSize: 52, maxChars: 20 },
         { a: 1349, b: 1425, c: 750, d: 1072, centerX: 911, fontSize: 52, maxChars: 20 },
       ],
-      39: [
-        { a: 1490, b: 1566, c: 42, d: 425, centerX: 234, fontSize: 52, maxChars: 20 },
-        { a: 1349, b: 1425, c: 705, d: 1072, centerX: 889, fontSize: 52, maxChars: 20 },
-      ],
-      40: [
+      32: [
         { a: 1490, b: 1566, c: 72, d: 458, centerX: 265, fontSize: 52, maxChars: 20 },
         { a: 1349, b: 1425, c: 738, d: 1072, centerX: 905, fontSize: 52, maxChars: 20 },
       ],
-      41: [
-        { a: 1490, b: 1566, c: 48, d: 350, centerX: 199, fontSize: 52, maxChars: 20 },
-        { a: 1349, b: 1425, c: 708, d: 1072, centerX: 890, fontSize: 52, maxChars: 20 },
-      ],
-      42: [
-        { a: 1490, b: 1566, c: 442, d: 830, centerX: 636, fontSize: 52, maxChars: 20 },
-        { a: 1349, b: 1425, c: 1104, d: 1480, centerX: 1292, fontSize: 52, maxChars: 20 },
-      ],
-      43: [
-        { a: 1490, b: 1566, c: 164, d: 546, centerX: 355, fontSize: 52, maxChars: 20 },
-        { a: 1349, b: 1425, c: 830, d: 1072, centerX: 951, fontSize: 52, maxChars: 20 },
-      ],
-      44: [
+      33: [
         { a: 1655, b: 1739, c: 79, d: 510, centerX: 295, fontSize: 58, maxChars: 20 },
         { a: 1499, b: 1583, c: 820, d: 1192, centerX: 1006, fontSize: 58, maxChars: 20 },
       ],
-      45: [
+      34: [
         { a: 1655, b: 1739, c: 79, d: 510, centerX: 295, fontSize: 58, maxChars: 20 },
         { a: 1499, b: 1583, c: 820, d: 1192, centerX: 1006, fontSize: 58, maxChars: 20 },
       ],
-      46: [
-        { a: 1655, b: 1739, c: 503, d: 936, centerX: 720, fontSize: 58, maxChars: 20 },
-        { a: 1499, b: 1583, c: 1235, d: 1665, centerX: 1450, fontSize: 58, maxChars: 20 },
-      ],
-      47: [
+      35: [
         { a: 1655, b: 1739, c: 79, d: 510, centerX: 295, fontSize: 58, maxChars: 20 },
         { a: 1499, b: 1583, c: 820, d: 1192, centerX: 1006, fontSize: 58, maxChars: 20 },
       ],
-      48: [
+      36: [
         { a: 1655, b: 1739, c: 79, d: 510, centerX: 295, fontSize: 58, maxChars: 20 },
         { a: 1499, b: 1583, c: 820, d: 1192, centerX: 1006, fontSize: 58, maxChars: 20 },
-      ],
-      50: [
-        { a: 1655, b: 1739, c: 348, d: 784, centerX: 566, fontSize: 58, maxChars: 20 },
-        { a: 1499, b: 1583, c: 1088, d: 1192, centerX: 1140, fontSize: 58, maxChars: 20 },
       ],
     },
   },
@@ -384,7 +332,7 @@ function getDuoSlots(lobbyNum) {
   const { duo } = config
   let baseSlots
   if (duo.overrides[lobbyNum]) baseSlots = duo.overrides[lobbyNum]
-  else if ([17, 19, 21, 23, 49].includes(lobbyNum)) baseSlots = duo.slots1200_2135
+  else if ([17, 19, 21, 23, 37].includes(lobbyNum)) baseSlots = duo.slots1200_2135
   else if (lobbyNum >= 8 && lobbyNum <= 16) baseSlots = duo.slots1080
   else baseSlots = duo.slots1200
   return baseSlots.map((s) => ({ ...s, yOffset: 3 }))
