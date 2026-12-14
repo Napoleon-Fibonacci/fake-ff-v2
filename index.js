@@ -9,6 +9,7 @@ const ASSETS = {
 }
 
 const LOBBY_COUNT = 30
+const DUO_LOBBY_COUNT = 50
 const SQUAD4_LOBBY_COUNT = 17
 const SQUAD5_LOBBY_COUNT = 24
 
@@ -89,6 +90,162 @@ const config = {
       { a: 877, b: 934, c: 1958, d: 2225, centerX: 2092, fontSize: 40, maxChars: 20 },
     ],
   },
+  duo: {
+    slots1200: [
+      { a: 1655, b: 1739, c: 84, d: 514, centerX: 299, fontSize: 58, maxChars: 20 },
+      { a: 1499, b: 1583, c: 824, d: 1192, centerX: 1008, fontSize: 58, maxChars: 20 },
+    ],
+    slots1200_2135: [
+      { a: 1657, b: 1741, c: 84, d: 514, centerX: 299, fontSize: 58, maxChars: 20 },
+      { a: 1500, b: 1584, c: 824, d: 1192, centerX: 1008, fontSize: 58, maxChars: 20 },
+    ],
+    slots1080: [
+      { a: 1490, b: 1566, c: 73, d: 463, centerX: 268, fontSize: 52, maxChars: 20 },
+      { a: 1349, b: 1425, c: 744, d: 1072, centerX: 908, fontSize: 52, maxChars: 20 },
+    ],
+    overrides: {
+      8: [
+        { a: 1490, b: 1566, c: 72, d: 462, centerX: 267, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 742, d: 1038, centerX: 890, fontSize: 52, maxChars: 20 },
+      ],
+      9: [
+        { a: 1490, b: 1566, c: 88, d: 478, centerX: 283, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 756, d: 1072, centerX: 914, fontSize: 52, maxChars: 20 },
+      ],
+      11: [
+        { a: 1490, b: 1566, c: 65, d: 455, centerX: 260, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 735, d: 1072, centerX: 904, fontSize: 52, maxChars: 20 },
+      ],
+      14: [
+        { a: 1490, b: 1566, c: 80, d: 470, centerX: 275, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 748, d: 1072, centerX: 910, fontSize: 52, maxChars: 20 },
+      ],
+      15: [
+        { a: 1490, b: 1566, c: 72, d: 462, centerX: 267, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 742, d: 1072, centerX: 907, fontSize: 52, maxChars: 20 },
+      ],
+      18: [
+        { a: 1655, b: 1739, c: 45, d: 476, centerX: 261, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 782, d: 1192, centerX: 987, fontSize: 58, maxChars: 20 },
+      ],
+      20: [
+        { a: 1655, b: 1739, c: 79, d: 510, centerX: 295, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 820, d: 1192, centerX: 1006, fontSize: 58, maxChars: 20 },
+      ],
+      21: [
+        { a: 1657, b: 1741, c: 84, d: 514, centerX: 299, fontSize: 58, maxChars: 20 },
+        { a: 1500, b: 1584, c: 824, d: 1140, centerX: 982, fontSize: 58, maxChars: 20 },
+      ],
+      22: [
+        { a: 1655, b: 1739, c: 75, d: 508, centerX: 292, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 818, d: 1140, centerX: 979, fontSize: 58, maxChars: 20 },
+      ],
+      24: [
+        { a: 1655, b: 1739, c: 88, d: 520, centerX: 304, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 828, d: 1192, centerX: 1010, fontSize: 58, maxChars: 20 },
+      ],
+      25: [
+        { a: 1655, b: 1739, c: 79, d: 510, centerX: 295, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 820, d: 1192, centerX: 1006, fontSize: 58, maxChars: 20 },
+      ],
+      26: [
+        { a: 1655, b: 1739, c: 88, d: 520, centerX: 304, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 828, d: 1192, centerX: 1010, fontSize: 58, maxChars: 20 },
+      ],
+      27: [
+        { a: 1657, b: 1741, c: 78, d: 508, centerX: 293, fontSize: 58, maxChars: 20 },
+        { a: 1500, b: 1584, c: 815, d: 1140, centerX: 978, fontSize: 58, maxChars: 20 },
+      ],
+      28: [
+        { a: 1655, b: 1739, c: 6, d: 142, centerX: 74, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 447, d: 882, centerX: 665, fontSize: 58, maxChars: 20 },
+      ],
+      29: [
+        { a: 1490, b: 1566, c: 8, d: 342, centerX: 175, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 676, d: 1072, centerX: 874, fontSize: 52, maxChars: 20 },
+      ],
+      30: [
+        { a: 1490, b: 1566, c: 84, d: 376, centerX: 230, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 746, d: 1072, centerX: 909, fontSize: 52, maxChars: 20 },
+      ],
+      31: [
+        { a: 1490, b: 1566, c: 208, d: 510, centerX: 359, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 880, d: 1072, centerX: 976, fontSize: 52, maxChars: 20 },
+      ],
+      32: [
+        { a: 1490, b: 1566, c: 70, d: 458, centerX: 264, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 754, d: 1072, centerX: 913, fontSize: 52, maxChars: 20 },
+      ],
+      33: [
+        { a: 1490, b: 1566, c: 220, d: 522, centerX: 371, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 890, d: 1072, centerX: 981, fontSize: 52, maxChars: 20 },
+      ],
+      34: [
+        { a: 1490, b: 1566, c: 450, d: 750, centerX: 600, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 1110, d: 1410, centerX: 1260, fontSize: 52, maxChars: 20 },
+      ],
+      35: [
+        { a: 1490, b: 1566, c: 42, d: 340, centerX: 191, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 705, d: 1072, centerX: 889, fontSize: 52, maxChars: 20 },
+      ],
+      36: [
+        { a: 1490, b: 1566, c: 45, d: 345, centerX: 195, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 715, d: 1072, centerX: 894, fontSize: 52, maxChars: 20 },
+      ],
+      37: [
+        { a: 1490, b: 1566, c: 75, d: 375, centerX: 225, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 740, d: 1072, centerX: 906, fontSize: 52, maxChars: 20 },
+      ],
+      38: [
+        { a: 1490, b: 1566, c: 75, d: 375, centerX: 225, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 750, d: 1072, centerX: 911, fontSize: 52, maxChars: 20 },
+      ],
+      39: [
+        { a: 1490, b: 1566, c: 42, d: 425, centerX: 234, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 705, d: 1072, centerX: 889, fontSize: 52, maxChars: 20 },
+      ],
+      40: [
+        { a: 1490, b: 1566, c: 72, d: 458, centerX: 265, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 738, d: 1072, centerX: 905, fontSize: 52, maxChars: 20 },
+      ],
+      41: [
+        { a: 1490, b: 1566, c: 48, d: 350, centerX: 199, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 708, d: 1072, centerX: 890, fontSize: 52, maxChars: 20 },
+      ],
+      42: [
+        { a: 1490, b: 1566, c: 442, d: 830, centerX: 636, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 1104, d: 1480, centerX: 1292, fontSize: 52, maxChars: 20 },
+      ],
+      43: [
+        { a: 1490, b: 1566, c: 164, d: 546, centerX: 355, fontSize: 52, maxChars: 20 },
+        { a: 1349, b: 1425, c: 830, d: 1072, centerX: 951, fontSize: 52, maxChars: 20 },
+      ],
+      44: [
+        { a: 1655, b: 1739, c: 79, d: 510, centerX: 295, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 820, d: 1192, centerX: 1006, fontSize: 58, maxChars: 20 },
+      ],
+      45: [
+        { a: 1655, b: 1739, c: 79, d: 510, centerX: 295, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 820, d: 1192, centerX: 1006, fontSize: 58, maxChars: 20 },
+      ],
+      46: [
+        { a: 1655, b: 1739, c: 503, d: 936, centerX: 720, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 1235, d: 1665, centerX: 1450, fontSize: 58, maxChars: 20 },
+      ],
+      47: [
+        { a: 1655, b: 1739, c: 79, d: 510, centerX: 295, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 820, d: 1192, centerX: 1006, fontSize: 58, maxChars: 20 },
+      ],
+      48: [
+        { a: 1655, b: 1739, c: 79, d: 510, centerX: 295, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 820, d: 1192, centerX: 1006, fontSize: 58, maxChars: 20 },
+      ],
+      50: [
+        { a: 1655, b: 1739, c: 348, d: 784, centerX: 566, fontSize: 58, maxChars: 20 },
+        { a: 1499, b: 1583, c: 1088, d: 1192, centerX: 1140, fontSize: 58, maxChars: 20 },
+      ],
+    },
+  },
   debug: false,
 }
 
@@ -122,7 +279,7 @@ function drawGradientUsername(ctx, username, cfg) {
   }
 
   ctx.font = `${size}px TeutonNormal`
-  const centerY = a + boxH / 2
+  const centerY = a + boxH / 2 + (cfg.yOffset || 0)
   const textW = ctx.measureText(name).width
   const gradX1 = cx - textW / 2
   const gradX2 = cx + textW / 2
@@ -215,10 +372,22 @@ function clampLobby(lobby, maxCount) {
 }
 
 function resolveSquadMode(mode, rawList) {
+  if (mode === 'duo') return 'duo'
   if (mode === 'squad4') return 'squad4'
   if (mode === 'squad5') return 'squad5'
+  if (mode !== 'squad' && rawList.length === 2) return 'duo'
   if (rawList.length > 0 && rawList.length <= 4) return 'squad4'
   return 'squad5'
+}
+
+function getDuoSlots(lobbyNum) {
+  const { duo } = config
+  let baseSlots
+  if (duo.overrides[lobbyNum]) baseSlots = duo.overrides[lobbyNum]
+  else if ([17, 19, 21, 23, 49].includes(lobbyNum)) baseSlots = duo.slots1200_2135
+  else if (lobbyNum >= 8 && lobbyNum <= 16) baseSlots = duo.slots1080
+  else baseSlots = duo.slots1200
+  return baseSlots.map((s) => ({ ...s, yOffset: 3 }))
 }
 
 function sanitizeFilename(name, fallback) {
@@ -248,6 +417,7 @@ function getSquadSlots(squadMode, lobbyNum) {
 
 async function generateFF({ username = 'Player', usernames = null, mode = null, lobby = null, outputDir = './' } = {}) {
   const isSquad =
+    mode === 'duo' ||
     mode === 'squad' ||
     mode === 'squad4' ||
     mode === 'squad5' ||
@@ -262,9 +432,17 @@ async function generateFF({ username = 'Player', usernames = null, mode = null, 
         : [username]
 
     const squadMode = resolveSquadMode(mode, rawList)
-    const maxCount = squadMode === 'squad4' ? SQUAD4_LOBBY_COUNT : SQUAD5_LOBBY_COUNT
+    const maxCount =
+      squadMode === 'duo'
+        ? DUO_LOBBY_COUNT
+        : squadMode === 'squad4'
+          ? SQUAD4_LOBBY_COUNT
+          : SQUAD5_LOBBY_COUNT
     const lobbyNum = clampLobby(lobby, maxCount)
-    const activeSlots = getSquadSlots(squadMode, lobbyNum)
+    const activeSlots =
+      squadMode === 'duo'
+        ? getDuoSlots(lobbyNum)
+        : getSquadSlots(squadMode, lobbyNum)
 
     const resolvedNames = activeSlots.map((_, i) =>
       rawList[i] === undefined ? 'Player' : rawList[i]
@@ -312,6 +490,10 @@ async function generateFF({ username = 'Player', usernames = null, mode = null, 
   }
 }
 
+function generateDuo(options = {}) {
+  return generateFF({ ...options, mode: 'duo' })
+}
+
 function generateSquad(options = {}) {
   return generateFF({ ...options, mode: options.mode || 'squad' })
 }
@@ -326,6 +508,7 @@ function generateSquad5(options = {}) {
 
 module.exports = generateFF
 module.exports.generateFF = generateFF
+module.exports.generateDuo = generateDuo
 module.exports.generateSquad = generateSquad
 module.exports.generateSquad4 = generateSquad4
 module.exports.generateSquad5 = generateSquad5

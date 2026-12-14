@@ -1,6 +1,6 @@
 {
   "name": "fake-ff-v2",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Fake Free Fire lobby card generator",
   "main": "index.js",
   "files": [
@@ -22,6 +22,7 @@
     "free-fire",
     "fake-ff",
     "card-generator",
+    "duo",
     "canvas",
     "telegram-bot",
     "whatsapp-bot"
