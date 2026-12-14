@@ -8,7 +8,7 @@ Fake Free Fire lobby card generator — support bot WA, Telegram, website, dan l
 
 ## Preview
 
-<img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/Assets/main/Image/IMG_20260605_061843_412.jpg" width="250"/>
+<img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/preview.jpg" width="250"/>
 
 ## Installation
 
@@ -226,6 +226,9 @@ console.log(squad4)
 | 24 | <img src="https://raw.githubusercontent.com/Napoleon-Fibonacci/fake-ff-v2/main/assets/lobby/squad5/24.jpeg" width="250"/> |
 
 ## Changelog
+
+### 1.0.2
+- Perbaiki gambar preview di README (sekarang dari repo ini, tidak lagi broken image)
 
 ### 1.0.1
 - **Baru:** mode **Duo** (2 pemain) dengan 50 lobby — `generateDuo()` atau kirim 2 nama tanpa `mode`
